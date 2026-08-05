@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\Dream\\DreamLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|d:\\programming\\dream\\dreamlab\\dream lab\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\navigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\navigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\navigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\navigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\code-snippet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|D:\\Programming\\Dream\\DreamLab\\dream lab\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{90F55FA8-E50D-450B-93B8-5996867DE9F9}|Dream Lab\\Dream Lab.csproj|solutionrelative:dream lab\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Login.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Login.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Login.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:34:23.886Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Form1.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Form1.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Form1.cs",
+              "RelativeToolTip": "Dream Lab\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAnwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:12:50.581Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Test.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Test.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Test.cs",
+              "RelativeToolTip": "Dream Lab\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:50:03.356Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Patient.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Patient.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Patient.cs",
+              "RelativeToolTip": "Dream Lab\\Patient.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAawDQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:08:05.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "code-snippet.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\code-snippet.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\code-snippet.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:19:57.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Reservation.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Reservation.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Reservation.cs",
+              "RelativeToolTip": "Dream Lab\\Reservation.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:41:14.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Navigation.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Navigation.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Navigation.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Navigation.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Navigation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:02:53.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Navigation.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Navigation.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Navigation.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Navigation.cs",
+              "RelativeToolTip": "Dream Lab\\Navigation.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAIA8wDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:35:58.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Patient.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Patient.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Patient.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Patient.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:01:03.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Test.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Test.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Test.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Test.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:41:02.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Category.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Category.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Category.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Category.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:23:04.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Category.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Category.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Category.cs",
+              "RelativeToolTip": "Dream Lab\\Category.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAEwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T00:23:16.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Login.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Login.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Login.cs",
+              "RelativeToolTip": "Dream Lab\\Login.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAlwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:04:47.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Form1.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Form1.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:10:56.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Reservation.cs [Design]",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Reservation.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Reservation.cs",
+              "ToolTip": "D:\\Programming\\Dream\\Dream Lab\\Dream Lab\\Reservation.cs [Design]",
+              "RelativeToolTip": "..\\Dream Lab\\Dream Lab\\Reservation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:30:37.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Dream Lab\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:50:26.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Program.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Program.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Program.cs",
+              "RelativeToolTip": "Dream Lab\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:49:41.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Dream Lab\\Properties\\Settings.Designer.cs",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Dream Lab\\Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T12:50:19.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Dream Lab\\Properties\\Resources.resx",
+              "ToolTip": "D:\\Programming\\Dream\\DreamLab\\Dream Lab\\Properties\\Resources.resx",
+              "RelativeToolTip": "Dream Lab\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-23T12:50:22.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
